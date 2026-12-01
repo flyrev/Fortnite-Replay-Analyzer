@@ -16,7 +16,7 @@ COPY . ./
 RUN dotnet publish FortniteReplayAnalyzer.csproj -c Release -o out
 
 # Build runtime image
-FROM mcr.microsoft.com/dotnet/aspnet:10.0
+FROM mcr.microsoft.com/dotnet/aspnet:11.0
 WORKDIR /app
 COPY --from=build-env /app/out .
 
