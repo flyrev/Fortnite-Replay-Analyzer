@@ -41,5 +41,10 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "sockjs": {
+      "websocket-driver": "0.8.3"
+    }
   }
 }
